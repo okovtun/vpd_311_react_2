@@ -1,3 +1,8 @@
+TODO:
+1. Оформить карточки, в которых отображаются люди;
+2. Карточки должны отображаться плиткой;
+3. Задить проект на GitHub и GitHub Pages;
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
